@@ -1,0 +1,66 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 900px;
+    margin: auto;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+    width: calc(20% - 22px);
+}
+
+#search {
+    width: 97%;
+    margin-top: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    cursor: pointer;
+    color: white;
+    border-radius: 5px;
+    background: #007bff;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+
+td button {
+    background: red;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th {
+    background: #eee;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}

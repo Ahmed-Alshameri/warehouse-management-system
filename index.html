@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Inventory System</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h2>Inventory Management</h2>
+
+      <!-- Inputs -->
+      <input type="text" id="name" placeholder="Product Name" />
+      <input type="text" id="code" placeholder="Item Code" />
+      <input type="text" id="color" placeholder="Color" />
+      <input type="text" id="location" placeholder="Location" />
+      <input type="number" id="quantity" placeholder="Quantity" />
+
+      <button onclick="addProduct()">Add</button>
+
+      <!-- Search -->
+      <input
+        type="text"
+        id="search"
+        placeholder="Search by name or code..."
+        onkeyup="searchProduct()"
+      />
+
+      <!-- Table -->
+      <table id="table">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Code</th>
+            <th>Color</th>
+            <th>Location</th>
+            <th>Quantity</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
